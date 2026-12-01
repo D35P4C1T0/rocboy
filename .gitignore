@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+rocboy
+*.o
+*.a
+
+# Runtime / test outputs
+*.sav
+*.ppm
+*.png
+__pycache__/
+*.pyc
+GBEmulatorShootout/
+
+# Local editor & task scratch
+.vscode/
+TASK.md
